@@ -1,9 +1,3 @@
-# 包含配置与自定义
-
-<div align="right">
-  <a href="Configuration">English</a> | <strong>简体中文</strong>
-</div>
-
 ```text
 Nyxuri
 ├── install.sh                  # 极简引导入口

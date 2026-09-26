@@ -1,13 +1,19 @@
-### [Home](Home) | [中文](Home-zh)
+### 简体中文
+- [包含配置与自定义](Configuration-zh)
+- [预设与零件体系](Presets-zh)
+- [快捷键全景图](Keybindings-zh)
+- [CLI 命令参考手册](CLI-Reference-zh)
+- [常见故障排除指南](Troubleshooting-zh)
 
 ---
 
-- [Included Configs](Configuration)
-- [Presets](Presets)
+### English
+- [Configuration](Configuration)
+- [Presets & Parts](Presets)
 - [Keybindings](Keybindings)
-- [Tooling](CLI-Reference)
+- [CLI Reference](CLI-Reference)
 - [Troubleshooting](Troubleshooting)
 
 ---
 
-[GitHub Repository](https://github.com/ech678/Nyxuri)
+[返回 GitHub 仓库](https://github.com/ech678/Nyxuri)

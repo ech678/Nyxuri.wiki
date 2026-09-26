@@ -1,33 +1,14 @@
-# Nyxuri Wiki
-
-<div align="right">
-  <strong>English</strong> | <a href="Home-zh">简体中文</a>
-</div>
-
+Nyxuri is a Material You desktop suite and management engine for Arch Linux / CachyOS.
 The root README serves as a minimal storefront and bootstrap entrypoint. This Wiki houses the full configuration layout, preset details, complete keybindings, CLI tooling matrix, and troubleshooting guides.
 
 ---
 
-## Navigation
+## Documentation Index
 
-- [Included Configs & Customization (Configuration)](Configuration)
-  - Directory tree
-  - Dunder protocol reference (`__custom__` preservation)
-  - Post-deploy hooks (`hooks/`)
-- [Presets (Presets)](Presets)
-  - Official preset list (Kitty / Niri)
-  - Modular Parts slots
-  - Preset management commands
-- [Keybindings (Keybindings)](Keybindings)
-  - Window management shortcuts
-  - System and components shortcuts
-- [Tooling (CLI-Reference)](CLI-Reference)
-  - Top-level, deploy, snapshots, system, uninstall, and extensions tables
-  - Cheatsheet `nyxhelp`
-- [Troubleshooting (Troubleshooting)](Troubleshooting)
-  - Noctalia hangs on startup (ddcutil)
-  - Browser video artifacts and black boxes
-  - Plugin repo corrupted
-  - Greeter passwordless sync
-  - Nautilus / Libadwaita light mode fix
-  - Brave theme toggle cold-start workaround
+| Topic | Summary | Reference |
+| :--- | :--- | :--- |
+| Included Configs & Customization | Directory tree, Dunder protocol preservation, post-deploy hooks | [Read guide](Configuration) |
+| Presets & Modular Parts | Official Kitty/Niri presets, Parts slots, custom presets | [Read guide](Presets) |
+| Complete Keybindings | Window & column navigation, shell action gateway, nyxhelp | [Read guide](Keybindings) |
+| CLI Reference Manual | Deploy, update, snapshot rollback, doctor, uninstall matrix | [Read guide](CLI-Reference) |
+| Troubleshooting Guide | DDC bus conflict, hybrid GPU video artifacts, CSS cleanups | [Read guide](Troubleshooting) |

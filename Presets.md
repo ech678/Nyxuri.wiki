@@ -1,9 +1,3 @@
-# Presets
-
-<div align="right">
-  <strong>English</strong> | <a href="Presets-zh">简体中文</a>
-</div>
-
 Some apps ship flavor variants — presets layer between defaults and your `__custom__` files, so switching never touches your own tweaks.
 
 Built-in official presets:
@@ -16,6 +10,10 @@ Built-in official presets:
   - `glow-material-you`: focus glow follows Noctalia's active Material You wallpaper palette (dynamically re-rendered in real time)
 
 The preset architecture also supports modular Parts slots (e.g. `glow` and `effects` in `niri`), allowing full preset switching as well as granular piece-by-piece overlay.
+
+---
+
+## Preset commands
 
 | Command | Description |
 | :--- | :--- |

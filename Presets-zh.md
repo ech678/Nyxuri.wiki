@@ -1,9 +1,3 @@
-# 预设
-
-<div align="right">
-  <a href="Presets">English</a> | <strong>简体中文</strong>
-</div>
-
 有些应用自带多套风味——预设叠在默认配置和你的 `__custom__` 之间，切换不会碰你的自定义改动。
 
 内置官方预设：
@@ -16,6 +10,10 @@
   - `glow-material-you`：聚焦光晕跟随 Noctalia 当前壁纸提取的 Material You 配色（实时动态重绘）
 
 预设体系同时支持独立零件插槽（Parts slot，如 `niri` 的 `glow` 与 `effects`），既可一键应用整套预设，也能自由组合叠加视觉部件。
+
+---
+
+## 预设管理指令
 
 | 指令 | 作用 |
 | :--- | :--- |

@@ -1,9 +1,3 @@
-# Included Configs & Customization
-
-<div align="right">
-  <strong>English</strong> | <a href="Configuration-zh">简体中文</a>
-</div>
-
 ```text
 Nyxuri
 ├── install.sh                  # lightweight bootstrap entrypoint

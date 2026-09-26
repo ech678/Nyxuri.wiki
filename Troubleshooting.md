@@ -1,14 +1,8 @@
-# Troubleshooting
-
-<div align="right">
-  <strong>English</strong> | <a href="Troubleshooting-zh">简体中文</a>
-</div>
-
 When encountering issues, run `./install.sh doctor` first.
 
 ---
 
-### Noctalia hangs on startup
+## Noctalia hangs on startup
 `ddcutil` can time out scanning the I2C bus (common on NVIDIA).
 
 Disable `ddcutil` in `~/.config/noctalia/noctalia-config.toml`:
@@ -22,7 +16,7 @@ Brightness keys still work: internal panels go through Noctalia backlight, exter
 
 ---
 
-### Browser video looks stacked, black, or see-through
+## Browser video looks stacked, black, or see-through
 Hybrid GPU (AMD/Intel iGPU + NVIDIA dGPU) used to force NVIDIA video decode for every app.
 
 Nyxuri used to uncomment `GBM_BACKEND=nvidia-drm` and `LIBVA_DRIVER_NAME=nvidia` whenever `lspci` mentioned NVIDIA. On hybrid laptops the compositor stays on the iGPU, so Chromium/Brave can decode on NVIDIA and present on AMD/Intel — a few videos then corrupt the window.
@@ -33,7 +27,7 @@ The old `ELECTRON_OZONE_PLATFORM_HINT "auto"` setting has also been removed; som
 
 ---
 
-### Plugin repo corrupted
+## Plugin repo corrupted
 Noctalia hangs while checking out plugins.
 
 Run the following commands to reset the plugin repos:
@@ -45,7 +39,7 @@ git -C ~/.local/state/noctalia/plugins/sources/official/repo reset --hard HEAD
 
 ---
 
-### Greeter sync asks for a password
+## Greeter sync asks for a password
 Add a Polkit rule (`nyxuri greeter install` does this for you).
 
 Install the Polkit rule manually if needed:
@@ -63,7 +57,7 @@ EOF'
 
 ---
 
-### Nautilus or Libadwaita apps stuck in light mode
+## Nautilus or Libadwaita apps stuck in light mode
 Leftover user CSS overrides dark mode.
 
 If Noctalia's built-in GTK templates or old tools generated `noctalia.css` or `gtk.css` in `~/.config/gtk-4.0/`, GTK4 forces those CSS color definitions over system dark mode.
@@ -78,7 +72,7 @@ rm -f ~/.config/gtk-4.0/gtk.css ~/.config/gtk-4.0/noctalia.css ~/.config/gtk-3.0
 
 ---
 
-### Brave doesn't follow theme toggle
+## Brave doesn't follow theme toggle
 Brave cold-start bug (not a Nyxuri issue).
 
 On non-GNOME Wayland compositors, Brave's portal theme-signal subscription fails to initialize on cold start, so `nyxuri theme toggle` doesn't recolor it. Open `brave://settings/appearance` and switch theme mode once (e.g. Classic → GTK → Classic) to wake it up; it follows live afterwards without restarting Brave. Needs re-waking after each Brave restart.

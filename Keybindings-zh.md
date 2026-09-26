@@ -1,11 +1,4 @@
-# 快捷键
-
-<div align="right">
-  <a href="Keybindings">English</a> | <strong>简体中文</strong>
-</div>
-
-> [!TIP]
-> 快速查看：`nyxhelp keys`。Niri 完整按键覆盖层按 <kbd>Super</kbd> + <kbd>/</kbd>。
+快速查看：`nyxhelp keys`。Niri 完整按键覆盖层按 <kbd>Super</kbd> + <kbd>/</kbd>。
 
 ---
 

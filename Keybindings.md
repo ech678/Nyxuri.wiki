@@ -1,11 +1,4 @@
-# Keybindings
-
-<div align="right">
-  <strong>English</strong> | <a href="Keybindings-zh">简体中文</a>
-</div>
-
-> [!TIP]
-> Quick reference: `nyxhelp keys`. For Niri's full overlay, press <kbd>Super</kbd> + <kbd>/</kbd>.
+Quick reference: `nyxhelp keys`. For Niri's full overlay, press <kbd>Super</kbd> + <kbd>/</kbd>.
 
 ---
 

@@ -1,16 +1,10 @@
-# Tooling
-
-<div align="right">
-  <strong>English</strong> | <a href="CLI-Reference-zh">简体中文</a>
-</div>
-
 `nyxuri` manages install, snapshots and diagnostics. Interactive deployments create a snapshot in `~/.config/nyxuri/backups/` by default.
 
 > Legacy Bash users must run the bootstrap entrypoint before using these commands. The old `nyxniri update` cannot perform the directory migration.
 
 ---
 
-### Top-level
+## Top-level
 
 | Command | Description |
 | :--- | :--- |
@@ -19,7 +13,7 @@
 
 ---
 
-### Deploy
+## Deploy
 
 | Command | Description |
 | :--- | :--- |
@@ -28,7 +22,7 @@
 
 ---
 
-### Snapshots
+## Snapshots
 
 | Command | Description |
 | :--- | :--- |
@@ -39,7 +33,7 @@
 
 ---
 
-### System
+## System
 
 | Command | Description |
 | :--- | :--- |
@@ -52,7 +46,7 @@
 
 ---
 
-### Uninstall
+## Uninstall
 
 | Command | Description |
 | :--- | :--- |
@@ -61,7 +55,7 @@
 
 ---
 
-### Extensions
+## Extensions
 
 | Command | Description |
 | :--- | :--- |
@@ -72,7 +66,7 @@
 
 ---
 
-### Cheatsheet `nyxhelp`
+## Cheatsheet nyxhelp
 
 `nyxhelp` is a compact fzf-based reference for the CLI, shell helpers, and core keybindings:
 

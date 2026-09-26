@@ -1,14 +1,8 @@
-# 故障排除
-
-<div align="right">
-  <a href="Troubleshooting">English</a> | <strong>简体中文</strong>
-</div>
-
 遇到问题优先运行 `./install.sh doctor`。
 
 ---
 
-### Noctalia 启动卡死
+## Noctalia 启动卡死
 多为 `ddcutil` 扫描 I2C 总线超时（NVIDIA 常见）。
 
 在 `~/.config/noctalia/noctalia-config.toml` 里禁用 `ddcutil`：
@@ -22,7 +16,7 @@ enable_ddcutil = false
 
 ---
 
-### 浏览器视频叠画、黑块或整窗变透明
+## 浏览器视频叠画、黑块或整窗变透明
 核显 + NVIDIA 独显的机器曾被强制走 NVIDIA 视频驱动。
 
 旧版只要 `lspci` 里出现 NVIDIA，就会打开 `GBM_BACKEND=nvidia-drm` 和 `LIBVA_DRIVER_NAME=nvidia`。混合显卡笔记本的桌面仍在核显上合成，Chromium/Brave 却可能在独显硬解，再交回核显显示——少数视频就会把窗口画花。
@@ -33,7 +27,7 @@ enable_ddcutil = false
 
 ---
 
-### 插件仓库损坏
+## 插件仓库损坏
 Noctalia 拉取插件卡住。
 
 重置插件仓库：
@@ -45,7 +39,7 @@ git -C ~/.local/state/noctalia/plugins/sources/official/repo reset --hard HEAD
 
 ---
 
-### Greeter 同步要密码
+## Greeter 同步要密码
 加一条 Polkit 免密规则（`nyxuri greeter install` 会自动写入）。
 
 手动添加 Polkit 规则：
@@ -63,7 +57,7 @@ EOF'
 
 ---
 
-### Nautilus 或 Libadwaita 应用白屏 / 深色模式失效
+## Nautilus 或 Libadwaita 应用白屏 / 深色模式失效
 旧 CSS 覆盖了系统主题。
 
 如果之前用过 Noctalia 自带 GTK 模板或其他美化工具，会在 `~/.config/gtk-4.0/` 生成 `noctalia.css` 或 `gtk.css`，GTK4 会优先加载并写死白色背景。
@@ -78,7 +72,7 @@ rm -f ~/.config/gtk-4.0/gtk.css ~/.config/gtk-4.0/noctalia.css ~/.config/gtk-3.0
 
 ---
 
-### Brave 切换主题后不变色
+## Brave 切换主题后不变色
 Brave 冷启动 bug（非 Nyxuri 问题）。
 
 Brave 在非 GNOME Wayland 上冷启动时，portal 主题信号订阅未正确初始化，`nyxuri theme toggle` 后不变色。去 `brave://settings/appearance` 手动切一次主题模式（如"经典"→"GTK"→"经典"）即可唤醒，此后实时跟随，无需重启 Brave；重启 Brave 后需再次唤醒。
